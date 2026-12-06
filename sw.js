@@ -1,4 +1,4 @@
-const V = 'c-202612052245';
+const V = 'c-202612060633';
 const A = ['./', 'index.html', 'd.bin', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(A)).then(() => self.skipWaiting()));
